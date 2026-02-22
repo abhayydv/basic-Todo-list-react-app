@@ -1,0 +1,22 @@
+*{
+    margin: auto;
+    margin-left: 100px;
+    margin-top: 25px;
+}
+input{
+    height: 30px;
+    width: 200px;
+    font-size: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+button{
+    border: 2px solid black;
+    height: 25px;
+    width: 60px;
+    border-radius: 10px;
+}
+li{
+    font-size: 30px;
+}
